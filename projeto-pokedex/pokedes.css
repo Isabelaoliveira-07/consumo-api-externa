@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  font-size: 1rem;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b91c1c;
+}
+
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card img {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 4px;
+  text-transform: uppercase;
+}
+
+.erro {
+  background-color: #7f1d1d;
+  border: 1px solid #ef4444;
+  padding: 14px;
+  border-radius: 6px;
+  color: #fecaca;
+}
